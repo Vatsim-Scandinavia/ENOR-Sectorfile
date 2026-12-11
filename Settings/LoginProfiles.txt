@@ -430,11 +430,11 @@ ATIS4:
 PROFILE:ENAN_APP:150:5
 ATIS2:Andøya Tower/Approach
 ATIS3:Feedback welcome at vatsca.org/feedback
-ATIS4:Non-radar environment within the TMA
+ATIS4:
 PROFILE:ENAN_TWR:50:4
 ATIS2:Andøya Tower
 ATIS3:Feedback welcome at vatsca.org/feedback
-ATIS4:Non-radar environment within the TMA
+ATIS4:
 PROFILE:ENDU_APP:150:5
 ATIS2:Bardufoss Approach
 ATIS3:Feedback welcome at vatsca.org/feedback
